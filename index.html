@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW - Ultimate Driving Machine</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #080d16;
+            color: white;
+        }
+
+        header {
+            background: #05080e;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            color: #168bff;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #168bff;
+        }
+
+        .hero {
+            height: 85vh;
+            background: linear-gradient(
+                rgba(0,0,0,0.55),
+                rgba(0,0,0,0.75)
+            ), url("https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1600");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 8%;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #168bff;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #168bff;
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            width: fit-content;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #005bbb;
+            transform: scale(1.05);
+        }
+
+        .section {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .section h2 span {
+            color: #168bff;
+        }
+
+        .cars {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .car-card {
+            background: #111b2b;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: 0.3s;
+            text-align: left;
+        }
+
+        .car-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px #168bff44;
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .car-card h3 {
+            padding: 15px 15px 5px;
+            color: #168bff;
+        }
+
+        .car-card p {
+            padding: 10px 15px 20px;
+            color: #ccc;
+        }
+
+        .about {
+            background: #101a29;
+            line-height: 1.8;
+        }
+
+        .contact {
+            background: #080d16;
+        }
+
+        .contact input,
+        .contact textarea {
+            display: block;
+            width: 100%;
+            max-width: 500px;
+            padding: 15px;
+            margin: 15px auto;
+            border: 1px solid #168bff;
+            background: #111b2b;
+            color: white;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #05080e;
+            padding: 25px;
+            text-align: center;
+            color: #aaa;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 7px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BMW</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#cars">Cars</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>BMW <span>Power</span></h1>
+    <p>Experience Luxury, Performance & Innovation.</p>
+    <a href="#cars" class="btn">Explore BMW</a>
+</section>
+
+<section class="section" id="cars">
+    <h2>Our <span>BMW Models</span></h2>
+    <p>Discover some amazing BMW vehicles.</p>
+
+    <div class="cars">
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800">
+            <h3>BMW M4</h3>
+            <p>Powerful performance and sporty design.</p>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800">
+            <h3>BMW Sports</h3>
+            <p>Modern styling with incredible performance.</p>
+        </div>
+
+        <div class="car-card">
+            <img src="https://images.unsplash.com/photo-1556189250-72ba954cfc2b?w=800">
+            <h3>BMW Luxury</h3>
+            <p>Premium comfort and advanced technology.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <h2>About <span>BMW</span></h2>
+    <p>
+        BMW is a world-famous German automobile brand.
+        It is known for luxury cars, innovative technology,
+        stylish designs and outstanding driving performance.
+        BMW represents the ultimate driving experience.
+    </p>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Contact <span>Us</span></h2>
+    <p>Send us a message.</p>
+
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 BMW Website | Designed with HTML, CSS & JavaScript</p>
+</footer>
+
+<script>
+    function sendMessage(event) {
+        event.preventDefault();
+        alert("Thank you! Your message has been received.");
+        event.target.reset();
+    }
+</script>
+
+</body>
+</html>
